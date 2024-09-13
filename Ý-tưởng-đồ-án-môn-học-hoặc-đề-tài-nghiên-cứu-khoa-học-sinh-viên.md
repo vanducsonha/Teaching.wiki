@@ -6,7 +6,7 @@ Một số ý tưởng liên quan đến đồ án hoặc nghiên cứu khoa h�
 Digital marketing:
 - Đo lường hiệu quả quảng cáo Google khi các trình duyệt tăng cường bảo vệ quyền riêng tư.
 - Triển khai hệ thống automation marketing với Mautic
-- Nghiên cứu và phân tích các yếu tố ảnh hưởng đến hành vi mua hàng (Nghiên cứu theo hướng kinh tế, phù hợp cho các bạn sau này muốn học MBA)
+- [Hướng kinh tế] Nghiên cứu và phân tích các yếu tố ảnh hưởng đến hành vi mua hàng (Nghiên cứu theo hướng kinh tế, phù hợp cho các bạn sau này muốn học MBA). Tham khảo các bài báo khoa học liên quan đến hướng này: https://scholar.google.com/scholar?hl=en&as_sdt=2007&as_ylo=2020&q=purchase+intention&btnG=
 
 CRM:
 - Quản lý danh mục khách hàng thương mại điện tử với thuật toán Machine Learning
