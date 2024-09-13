@@ -1,9 +1,10 @@
 Chào các bạn sinh viên,
 
-Một số ý tưởng liên quan đến đồ án hoặc nghiên cứu khoa học sinh viên:
+Một số ý tưởng liên quan đến đồ án hoặc nghiên cứu khoa học sinh viên.
+
 
 Digital marketing:
-- Đo lường hiệu quả quảng cáo Google khi các trình duyệt tăng cường bảo vệ quyền riêng tư. Yêu cầu: Biết lập trình cơ bản
+- Đo lường hiệu quả quảng cáo Google khi các trình duyệt tăng cường bảo vệ quyền riêng tư.
 - Triển khai hệ thống automation marketing với Mautic
 
 CRM:
