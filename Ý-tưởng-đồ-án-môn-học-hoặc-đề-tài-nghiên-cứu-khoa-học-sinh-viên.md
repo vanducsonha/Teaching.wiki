@@ -9,7 +9,7 @@ Digital marketing:
 - Nghiên cứu và phân tích các yếu tố ảnh hưởng đến hành vi mua hàng (Nghiên cứu theo hướng kinh tế, phù hợp cho các bạn sau này muốn học MBA)
 
 CRM:
-- Quản lý danh mục khách hàng thương mại điện tử với thuật toán Machine Learning (đã có người nhận)
+- Quản lý danh mục khách hàng thương mại điện tử với thuật toán Machine Learning
 - Phân tích hiệu quả quảng cáo Shopee theo thời gian thực và gợi ý đưa ra quyết định
 - Khai phá dữ liệu để khám phá sản phẩm hay được mua kèm 
 - Triển khai tổng đài điện thoại & và tích hợp với CRM
