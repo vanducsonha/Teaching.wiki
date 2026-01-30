@@ -16,7 +16,7 @@ Theo kế hoạch đào tạo, đa số sinh viên sẽ thực hiện khóa lu�
 
 ## 2. Các hướng đề tài nhận hướng dẫn
 
-Hiện tại, tôi tập trung hướng dẫn chính theo 02 hướng sau. Sinh viên cần đọc kỹ để tự đánh giá mức độ phù hợp trước khi liên hệ.
+Hiện tại, tôi tập trung hướng dẫn chính theo các hướng chính sau:
 
 ### A. Hướng nghiên cứu: Nghiên cứu định lượng trong kinh tế/marketing
 
