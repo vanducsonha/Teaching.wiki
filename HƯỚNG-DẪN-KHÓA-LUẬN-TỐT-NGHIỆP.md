@@ -1,0 +1,76 @@
+Khóa luận tốt nghiệp là học phần quan trọng, đòi hỏi sinh viên không chỉ nắm vững kiến thức chuyên môn mà còn phải có khả năng nghiên cứu, triển khai và làm việc một cách nghiêm túc, có kế hoạch. Bài viết này nhằm giúp sinh viên có định hướng rõ ràng trước khi liên hệ xin giảng viên hướng dẫn, cũng như hiểu rõ các yêu cầu khi thực hiện khóa luận.
+
+## 1. Thời điểm nên bắt đầu khóa luận
+
+Theo kế hoạch đào tạo, đa số sinh viên sẽ thực hiện khóa luận tốt nghiệp vào học kỳ 7 (học kỳ 1 của năm 4). Tuy nhiên, để khóa luận đạt chất lượng tốt, sinh viên không nên đợi đến khi đăng ký chính thức mới bắt đầu.
+
+* Trong thực tế, nhiều sinh viên lựa chọn **bắt đầu khóa luận sớm hơn lộ trình chính thức**. Việc bắt đầu sớm giúp sinh viên:
+
+* Có thời gian tìm hiểu kỹ cơ sở lý thuyết và phương pháp nghiên cứu
+
+* Thu thập, làm sạch và phân tích dữ liệu một cách bài bản
+
+* Có kết quả nghiên cứu sơ bộ trước khi đăng ký khóa luận
+
+* Giảm áp lực về thời gian và nâng cao chất lượng khóa luận cũng như điểm số
+
+## 2. Các hướng đề tài nhận hướng dẫn
+
+Hiện tại, tôi tập trung hướng dẫn chính theo 02 hướng sau. Sinh viên cần đọc kỹ để tự đánh giá mức độ phù hợp trước khi liên hệ.
+
+### A. Hướng ứng dụng: Triển khai CRM / ERP
+
+* Phân tích, thiết kế hoặc triển khai các hệ thống CRM, ERP cho doanh nghiệp
+
+* Đề tài ưu tiên gắn với bài toán thực tế, có bối cảnh doanh nghiệp cụ thể
+
+* Khuyến khích sinh viên có khả năng tiếp cận dữ liệu thật hoặc tham gia triển khai thực tế
+
+* Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
+
+### B. Hướng nghiên cứu: Nghiên cứu định lượng trong kinh tế/marketing
+
+Các chủ đề phổ biến: **hành vi khách hàng, ý định mua, sự hài lòng, lòng trung thành, trải nghiệm khách hàng…**
+
+Phương pháp nghiên cứu chính:
+
+* PLS-SEM ([>>Xem giới thiệu](https://www.phamlocblog.com/2021/03/mo-hinh-cau-truc-do-luong-pls.html))
+* SEM kết hợp ANN (SEM-ANN)
+* Ứng dụng xAI trong nghiên cứu định lượng
+
+Yêu cầu sinh viên có nền tảng về phương pháp nghiên cứu, thống kê và khả năng làm việc với phần mềm phân tích dữ liệu
+```
+👉 Các hướng đề tài khác chỉ được xem xét nếu có sự liên quan chặt chẽ hoặc phát triển trực tiếp từ hai hướng trên.
+```
+## 3. Yêu cầu về thời gian và cách làm việc
+
+Khóa luận tốt nghiệp không phải là học phần có thể làm theo kiểu đối phó hoặc dồn vào giai đoạn cuối. Vì vậy, sinh viên khi đăng ký làm khóa luận cần cam kết nghiêm túc về thời gian và tiến độ.
+
+Cụ thể, sinh viên làm khóa luận dưới sự hướng dẫn của tôi cần đáp ứng các yêu cầu sau:
+
+* Lên trường làm việc tối thiểu 02 buổi/tuần (tự học, làm việc nhóm, trao đổi trực tiếp)
+
+* Báo cáo tiến độ hằng tuần theo yêu cầu
+
+* Chủ động đọc tài liệu, đặt câu hỏi và chỉnh sửa theo góp ý
+
+* Tôn trọng timeline và các mốc công việc đã thống nhất
+
+## 4. Lưu ý trước khi liên hệ xin hướng dẫn
+
+* Mỗi giảng viên đều có yêu cầu và phong cách làm việc khác nhau
+
+* Số lượng sinh viên hướng dẫn là có giới hạn
+
+* Sinh viên nên liên hệ sớm để trao đổi rõ về hướng đề tài và mức độ phù hợp
+
+* Trường hợp không phù hợp, sinh viên vẫn còn đủ thời gian để liên hệ giảng viên khác
+
+## 5. Lời kết
+
+Khóa luận tốt nghiệp là cơ hội để sinh viên tổng hợp kiến thức, rèn luyện tư duy nghiên cứu và năng lực làm việc nghiêm túc. Việc chủ động bắt đầu sớm, chọn đúng hướng và cam kết thời gian sẽ tạo ra khác biệt rất lớn về chất lượng kết quả cuối cùng.
+
+Sinh viên có định hướng phù hợp với các nội dung trên có thể chủ động liên hệ trao đổi sớm để được tư vấn cụ thể hơn.
+```
+Chủ động luôn là lợi thế.
+```
