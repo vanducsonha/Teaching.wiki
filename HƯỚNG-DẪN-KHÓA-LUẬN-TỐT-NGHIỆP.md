@@ -28,10 +28,6 @@ Phương pháp nghiên cứu chính:
 * SEM kết hợp ANN (SEM-ANN)
 * Ứng dụng xAI trong nghiên cứu định lượng
 
-Yêu cầu sinh viên có nền tảng về phương pháp nghiên cứu, thống kê và khả năng làm việc với phần mềm phân tích dữ liệu
-```
-👉 Các hướng đề tài khác chỉ được xem xét nếu có sự liên quan chặt chẽ hoặc phát triển trực tiếp từ hai hướng trên.
-```
 ### B. Hướng ứng dụng: Triển khai CRM / ERP
 
 * Phân tích, thiết kế hoặc triển khai các hệ thống CRM, ERP cho doanh nghiệp
