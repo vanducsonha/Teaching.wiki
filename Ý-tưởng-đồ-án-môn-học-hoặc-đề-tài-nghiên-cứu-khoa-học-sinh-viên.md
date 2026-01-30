@@ -4,7 +4,7 @@ Một số ý tưởng liên quan đến đồ án hoặc nghiên cứu khoa h�
 
 1. Các định hướng nghiên cứu:
 - AI/Data Analytics in Business (hướng về AI)
-- Marketing, Purchase behavior (nghiên cứu hướng kinh tế)
+- Marketing, Customer behavior (nghiên cứu hướng kinh tế)
 
 2. Các ý tưởng lên quan đến môn học:
 
