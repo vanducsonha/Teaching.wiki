@@ -18,17 +18,7 @@ Theo kế hoạch đào tạo, đa số sinh viên sẽ thực hiện khóa lu�
 
 Hiện tại, tôi tập trung hướng dẫn chính theo 02 hướng sau. Sinh viên cần đọc kỹ để tự đánh giá mức độ phù hợp trước khi liên hệ.
 
-### A. Hướng ứng dụng: Triển khai CRM / ERP
-
-* Phân tích, thiết kế hoặc triển khai các hệ thống CRM, ERP cho doanh nghiệp
-
-* Đề tài ưu tiên gắn với bài toán thực tế, có bối cảnh doanh nghiệp cụ thể
-
-* Khuyến khích sinh viên có khả năng tiếp cận dữ liệu thật hoặc tham gia triển khai thực tế
-
-* Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
-
-### B. Hướng nghiên cứu: Nghiên cứu định lượng trong kinh tế/marketing
+### A. Hướng nghiên cứu: Nghiên cứu định lượng trong kinh tế/marketing
 
 Các chủ đề phổ biến: **hành vi khách hàng, ý định mua, sự hài lòng, lòng trung thành, trải nghiệm khách hàng…**
 
@@ -42,6 +32,17 @@ Yêu cầu sinh viên có nền tảng về phương pháp nghiên cứu, thốn
 ```
 👉 Các hướng đề tài khác chỉ được xem xét nếu có sự liên quan chặt chẽ hoặc phát triển trực tiếp từ hai hướng trên.
 ```
+### B. Hướng ứng dụng: Triển khai CRM / ERP
+
+* Phân tích, thiết kế hoặc triển khai các hệ thống CRM, ERP cho doanh nghiệp
+
+* Đề tài ưu tiên gắn với bài toán thực tế, có bối cảnh doanh nghiệp cụ thể
+
+* Khuyến khích sinh viên có khả năng tiếp cận dữ liệu thật hoặc tham gia triển khai thực tế
+
+* Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
+
+### C. Hướng thương mại điện tử (triển khai dự án thật)
 ## 3. Yêu cầu về thời gian và cách làm việc
 
 Khóa luận tốt nghiệp không phải là học phần có thể làm theo kiểu đối phó hoặc dồn vào giai đoạn cuối. Vì vậy, sinh viên khi đăng ký làm khóa luận cần cam kết nghiêm túc về thời gian và tiến độ.
