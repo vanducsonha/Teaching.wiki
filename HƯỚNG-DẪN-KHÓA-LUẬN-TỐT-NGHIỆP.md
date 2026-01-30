@@ -42,7 +42,10 @@ Yêu cầu sinh viên có nền tảng về phương pháp nghiên cứu, thốn
 
 * Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
 
-### C. Hướng thương mại điện tử (triển khai dự án thật)
+### C. Hướng thương mại điện tử
+* Triển khai dự án thật
+* Cần có dự án hoặc do GV giới thiệu
+
 ## 3. Yêu cầu về thời gian và cách làm việc
 
 Khóa luận tốt nghiệp không phải là học phần có thể làm theo kiểu đối phó hoặc dồn vào giai đoạn cuối. Vì vậy, sinh viên khi đăng ký làm khóa luận cần cam kết nghiêm túc về thời gian và tiến độ.
