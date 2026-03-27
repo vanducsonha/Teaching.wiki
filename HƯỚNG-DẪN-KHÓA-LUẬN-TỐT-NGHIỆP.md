@@ -27,6 +27,7 @@ Phương pháp nghiên cứu chính:
 * PLS-SEM ([>>Xem giới thiệu](https://www.phamlocblog.com/2021/03/mo-hinh-cau-truc-do-luong-pls.html))
 * SEM kết hợp ANN (SEM-ANN)
 * Ứng dụng xAI trong nghiên cứu định lượng
+* Các kỹ thuật, mô hình AI hiện đại trong nghiên cứu hành vi người dùng
 
 ### B. Hướng ứng dụng: Triển khai CRM / ERP
 
@@ -37,10 +38,6 @@ Phương pháp nghiên cứu chính:
 * Khuyến khích sinh viên có khả năng tiếp cận dữ liệu thật hoặc tham gia triển khai thực tế
 
 * Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
-
-### C. Hướng thương mại điện tử
-* Triển khai dự án thật
-* Cần có dự án hoặc do GV giới thiệu
 
 ## 3. Yêu cầu về thời gian và cách làm việc
 
@@ -55,6 +52,11 @@ Cụ thể, sinh viên làm khóa luận dưới sự hướng dẫn của tôi 
 * Chủ động đọc tài liệu, đặt câu hỏi và chỉnh sửa theo góp ý
 
 * Tôn trọng timeline và các mốc công việc đã thống nhất
+
+Một số lưu ý:
+* KHÔNG NHẬN sinh viên đang đi làm hoặc thực tập nhiều hơn 3 ngày/tuần trước khi ra trường
+* Đối với hướng nghiên cứu (AI in Business, Customer behavior) phải hoàn thành tối thiểu 80% phần tổng quan nghiên cứu trước khi đi thực tập ở doanh nghiệp
+* Nếu sinh viên chưa đi thực tập doanh nghiệp, nên ưu tiên hướng thực tập nào gần với hướng làm khóa luận tốt nghiệp, hoặc tốt nhất trao đổi với GVHD để trao đổi. GVHD có thể giới thiệu công việc phù hợp
 
 ## 4. Lưu ý trước khi liên hệ xin hướng dẫn
 
