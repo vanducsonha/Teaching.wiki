@@ -46,15 +46,13 @@ Khóa luận tốt nghiệp không phải là học phần có thể làm theo k
 Cụ thể, sinh viên làm khóa luận dưới sự hướng dẫn của tôi cần đáp ứng các yêu cầu sau:
 
 * Lên trường làm việc tối thiểu 02 buổi/tuần (tự học, làm việc nhóm, trao đổi trực tiếp)
-
 * Báo cáo tiến độ hằng tuần theo yêu cầu
-
 * Chủ động đọc tài liệu, đặt câu hỏi và chỉnh sửa theo góp ý
-
 * Tôn trọng timeline và các mốc công việc đã thống nhất
+* Để đảm bảo sự tập trung và chất lượng khóa luận/nghiên cứu, sinh viên chỉ tham gia duy nhất 1 nhóm nghiên cứu duy nhất (không tham gia thêm các nhóm, đề tài nghiên cứu khác)
 
-Một số lưu ý:
-* KHÔNG NHẬN sinh viên đang đi làm hoặc thực tập nhiều hơn 3 ngày/tuần trước khi ra trường
+Một số lưu ý thêm:
+* **KHÔNG NHẬN** sinh viên đang đi làm hoặc thực tập nhiều hơn 3 ngày/tuần trước khi ra trường
 * Đối với hướng nghiên cứu (AI in Business, Customer behavior) phải hoàn thành tối thiểu 80% phần tổng quan nghiên cứu trước khi đi thực tập ở doanh nghiệp
 * Nếu sinh viên chưa đi thực tập doanh nghiệp, nên ưu tiên hướng thực tập nào gần với hướng làm khóa luận tốt nghiệp, hoặc tốt nhất trao đổi với GVHD để trao đổi. GVHD có thể giới thiệu công việc phù hợp
 
