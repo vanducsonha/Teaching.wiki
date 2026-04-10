@@ -22,7 +22,7 @@ Hiện tại, tôi tập trung hướng dẫn chính theo các hướng chính s
 
 Các chủ đề phổ biến: **hành vi khách hàng, ý định mua, sự hài lòng, lòng trung thành, trải nghiệm khách hàng…**
 
-Phương pháp nghiên cứu chính:
+Các chủ đề tham khảo:
 
 * PLS-SEM ([>>Xem giới thiệu](https://www.phamlocblog.com/2021/03/mo-hinh-cau-truc-do-luong-pls.html))
 * SEM kết hợp ANN (SEM-ANN)
@@ -38,8 +38,9 @@ Phương pháp nghiên cứu chính:
 * Khuyến khích sinh viên có khả năng tiếp cận dữ liệu thật hoặc tham gia triển khai thực tế
 
 * Phù hợp với sinh viên định hướng làm việc trong doanh nghiệp, tư vấn, hoặc hệ thống thông tin
-
-## 3. Yêu cầu về thời gian và cách làm việc
+## 3. Tình trạng nhận đề tài KLTN
+* Xem ở đây: [Đề tài KLTN](https://github.com/vanducsonha/Teaching/wiki/%C4%90%E1%BB%81-t%C3%A0i-kh%C3%B3a-lu%E1%BA%ADn-t%E1%BB%91t-nghi%E1%BB%87p-t%E1%BA%A1i-UIT)
+## 4. Yêu cầu về thời gian và cách làm việc
 
 Khóa luận tốt nghiệp không phải là học phần có thể làm theo kiểu đối phó hoặc dồn vào giai đoạn cuối. Vì vậy, sinh viên khi đăng ký làm khóa luận cần cam kết nghiêm túc về thời gian và tiến độ.
 
@@ -57,7 +58,7 @@ Một số lưu ý thêm:
 * Đối với hướng nghiên cứu (AI in Business, Customer behavior) phải hoàn thành tối thiểu 80% phần tổng quan nghiên cứu trước khi đi thực tập ở doanh nghiệp
 * Nếu sinh viên chưa đi thực tập doanh nghiệp, nên ưu tiên hướng thực tập nào gần với hướng làm khóa luận tốt nghiệp, hoặc tốt nhất trao đổi với GVHD để trao đổi. GVHD có thể giới thiệu công việc phù hợp
 
-## 4. Lưu ý trước khi liên hệ xin hướng dẫn
+## 5. Lưu ý trước khi liên hệ xin hướng dẫn
 
 * Mỗi giảng viên đều có yêu cầu và phong cách làm việc khác nhau
 
@@ -67,7 +68,7 @@ Một số lưu ý thêm:
 
 * Trường hợp không phù hợp, sinh viên vẫn còn đủ thời gian để liên hệ giảng viên khác
 
-## 5. Lời kết
+## 6. Lời kết
 
 Khóa luận tốt nghiệp là cơ hội để sinh viên tổng hợp kiến thức, rèn luyện tư duy nghiên cứu và năng lực làm việc nghiêm túc. Việc chủ động bắt đầu sớm, chọn đúng hướng và cam kết thời gian sẽ tạo ra khác biệt rất lớn về chất lượng kết quả cuối cùng.
 
