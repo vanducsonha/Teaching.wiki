@@ -1,8 +1,8 @@
-# Hướng nghiên cứu hành vi người dùng, marketing:
+## Hướng nghiên cứu hành vi người dùng, marketing:
 * Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu 100%, định hướng làm nghiên cứu, giảng dạy
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
-# Hương nghiên cứu AI in Business:
+## Hương nghiên cứu AI in Business:
 * Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu, viết paper
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
