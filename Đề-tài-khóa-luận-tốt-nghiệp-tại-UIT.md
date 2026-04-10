@@ -2,8 +2,12 @@
 * Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu 100%, định hướng làm nghiên cứu, giảng dạy
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
-## Hương nghiên cứu AI in Business:
+## Hướng nghiên cứu AI in Business:
 * Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu, viết paper
+* Sinh viên làm KLTN kỳ 2/2027: Còn nhận
+* Sinh viên làm KLTN kỳ 1/2028: Còn nhận
+## Hướng ERP hoặc hướng ứng dụng khác:
+* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn làm TTTN + KLTN cùng một định hướng
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
 
