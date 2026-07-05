@@ -46,11 +46,11 @@ Khóa luận tốt nghiệp không phải là học phần có thể làm theo k
 
 Cụ thể, sinh viên làm khóa luận dưới sự hướng dẫn của tôi cần đáp ứng các yêu cầu sau:
 
-* Lên trường làm việc tối thiểu 02 buổi/tuần (tự học, làm việc nhóm, trao đổi trực tiếp)
-* Báo cáo tiến độ hằng tuần theo yêu cầu
+* Lên trường làm việc tối thiểu 02 buổi/tuần cố định (Một ngày full hoặc 2 buổi khác ngày). Buổi sáng từ 8:00, buổi chiều từ 13:00
+* Báo cáo tiến độ hằng tuần theo yêu cầu. Thầy có thể không nhận hướng dẫn nếu sinh viên không báo cáo thường xuyên
 * Chủ động đọc tài liệu, đặt câu hỏi và chỉnh sửa theo góp ý
 * Tôn trọng timeline và các mốc công việc đã thống nhất
-* Khi nhận được một yêu cầu/công việc mà GVHD không nói rõ deadline, sinh viên cần tìm hiểu sơ bộ để có câu trả lời hoặc trả lời về deadline (ngày trả lời dự kiên) trong vòng 24h.
+* Khi nhận được một yêu cầu/công việc mà GVHD không nói rõ deadline, sinh viên cần tìm hiểu sơ bộ để có câu trả lời hoặc trả lời về deadline (ngày trả lời dự kiến) trong vòng 24h
 * Để đảm bảo sự tập trung và chất lượng khóa luận/nghiên cứu, sinh viên chỉ tham gia duy nhất 1 nhóm nghiên cứu duy nhất (không tham gia thêm các nhóm, đề tài nghiên cứu khác)
 
 Một số lưu ý thêm:
