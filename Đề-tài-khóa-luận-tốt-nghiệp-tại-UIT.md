@@ -1,13 +1,13 @@
 ## Hướng nghiên cứu hành vi người dùng, marketing:
-* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu 100%, định hướng làm nghiên cứu, giảng dạy
+* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận 1 nhóm
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
 ## Hướng nghiên cứu AI in Business:
-* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn tập trung nghiên cứu, viết paper
+* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận 1 nhóm
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
 ## Hướng ERP hoặc hướng ứng dụng khác:
-* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot, trừ trường hợp đặc biệt: muốn làm TTTN + KLTN cùng một định hướng
+* Sinh viên làm KLTN kỳ 1/2027: Đã hết slot
 * Sinh viên làm KLTN kỳ 2/2027: Còn nhận 1 nhóm
 * Sinh viên làm KLTN kỳ 1/2028: Còn nhận
 
@@ -16,8 +16,9 @@
 Danh sách SV làm KLTN:
 
 ### Kỳ 1/2027 (dự kiến)
-* Kiên, Bảo
+* Thọ, Phong
 * Trang, Ly
+* Kiên, Bảo
 * Toàn, Bảo
 * Thư, Tuyền
 * Thạch, Quỳnh Như
